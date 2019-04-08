@@ -1,0 +1,1 @@
+El estilo que rige a lo largo del sitio web bookalo.es viene definido por los siguientes parámetros
